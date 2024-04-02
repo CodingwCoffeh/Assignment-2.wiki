@@ -3,7 +3,7 @@
 ![1](https://github.com/CodingwCoffeh/Assignment-2/blob/main/Ansible/Assets/311614306-e33089a1-e546-44f5-857f-77ac26c01207.jpg)
 ## Output
 ![1.1](https://github.com/CodingwCoffeh/Assignment-2/blob/main/Ansible/Assets/311614603-5f450260-4c2a-4a87-8f19-31ee82d434d7.jpg)
-## ii)Using Inventory Variables
+## ii) Using Inventory Variables
 ![2](https://github.com/CodingwCoffeh/Assignment-2/blob/main/Ansible/Assets/311614775-72e1b20b-921b-486d-873b-506f6588d457.jpg)
 ## Output
 ![2.1](https://github.com/CodingwCoffeh/Assignment-2/blob/main/Ansible/Assets/311614905-ff8b5363-916d-4676-bd1a-3097f7bc2796.jpg)
